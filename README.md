@@ -16,7 +16,21 @@
 
 I keep pulling at problems until I can build something useful.
 
-## Toolbox
+## Selected projects
+
+| Project | My contribution |
+| --- | --- |
+| [Agent BOB](https://github.com/Humza1423/Agent-BOB) | Connected mobile recording, speech recognition and call instructions in a JAMHacks team prototype. |
+| [ClassCade](https://github.com/Humza1423/ClassCade) | Worked on the [classroom backend](https://github.com/Humza1423/ClassCade/blob/main/backend/main.py) and [game stats](https://github.com/Humza1423/ClassCade/blob/main/game/stats.py) that turn assessment results into gameplay changes. |
+| [Calculator](https://github.com/Humza1423/Calculator) | Built a Python expression evaluator with separate stacks for operators and values. |
+
+**Inside Agent BOB** · Vosk transcribes a recorded request before a model drafts instructions for a call.
+
+![Agent BOB processing stages from a recording to a transcript and call instructions](assets/voice-path.svg)
+
+<details>
+<summary>Toolbox</summary>
+
 
 | | |
 | --- | --- |
@@ -24,6 +38,8 @@ I keep pulling at problems until I can build something useful.
 | **Frameworks** | React · Next.js · FastAPI · Flask · Django · NumPy · Tailwind CSS |
 | **AI / ML** | RAG · Machine Learning · AI-agent pipelines · Computer Vision · Conversational AI · NLP · LLMs |
 | **Engineering** | Git · Docker · AWS · Vercel · Pytest · CI/CD |
+
+</details>
 
 ## Where I’ve built
 
