@@ -14,7 +14,7 @@
   <a href="https://x.com/ali_hamzah1723">X / Twitter</a>
 </p>
 
-I keep pulling at problems until I can build something useful.
+I love learning and then realizing I have so much more to learn.
 
 ## Toolbox
 
