@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 108" role="img" aria-labelledby="title">
+  <title id="title">Agent BOB turns recorded speech into text with Vosk, then asks a model to draft call instructions.</title>
+  <rect width="700" height="108" rx="12" fill="#211d32"/>
+  <g fill="none" stroke-width="3" stroke-linecap="round">
+    <path stroke="#f6c453" d="M30 51v7m6-14v20m6-25v30m6-25v18m6-10v4m6-20v36m6-30v23m6-13v6"/>
+    <path stroke="#ad9aff" d="M263 38h31m-31 9h26m-26 9h31m-31 9h14M488 39h34v24h-20l-10 8v-8h-4z"/>
+    <path stroke="#f6c453" d="M202 54h30l-7-7m7 7-7 7m203-7h30l-7-7m7 7-7 7"/>
+  </g>
+  <g fill="#faf8ff" font-family="Arial,sans-serif" font-size="19" font-weight="600">
+    <text x="86" y="61">Recording</text><text x="309" y="61">Transcript</text><text x="540" y="61">Instructions</text>
+  </g>
+</svg>
