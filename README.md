@@ -47,4 +47,12 @@ I love learning and then realizing I have so much more to learn. &nbsp; [LinkedI
 
 ---
 
+**[Blender² ↗](https://github.com/rayanali2/blendersquared)** &nbsp; A 3D modeler built inside Blender with Geometry Nodes. Its local geometry agent can check a mesh against a requirement, preview a repair, and run the same check again.
+
+<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-demo.mp4"><img src="assets/blender2.gif" width="100%" alt="Blender² running a height check inside Blender. Select the preview to watch the full walkthrough."></a>
+
+[Watch the full demo · 2:15](https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-demo.mp4) · [Try Rayan’s interactive demo](https://rayanali.ca/#blendersquared)
+
+---
+
 **[Sentinel ↗](https://github.com/Humza1423/Sentinel--For-Ai-Assistant-Security-)** &nbsp; Testing how AI agents handle financial disputes. · *In development*
