@@ -47,9 +47,11 @@ I love learning and then realizing I have so much more to learn. &nbsp; [LinkedI
 
 ---
 
-**[Blender² ↗](https://github.com/rayanali2/blendersquared)** &nbsp; A 3D modeler inside Blender, with a local AI geometry agent. Geometry Nodes draw the inner viewport, pick the face you click, and extrude it.
+**[Blender² ↗](https://github.com/rayanali2/blendersquared/tree/codex/agent-native-showcase)** &nbsp; Turn a modeling requirement into a test you can run every time a mesh changes. A local AI agent helps write the check. Preview a repair in Blender, then compare the original and repaired geometry on a computer built from Geometry Nodes.
 
-<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-modeler.mp4"><img src="assets/blender2-modeler.webp" width="100%" alt="A desktop monitor shows Blender². The camera moves in as a cube face is selected and extruded, then pulls back to reveal the monitor inside Blender’s own viewport."></a>
+<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-lab.mp4"><img src="assets/blender2-lab.webp" width="100%" alt="The Blender² computer checks a two-metre height requirement. The original mesh fails at half a metre and the repair passes. Changing the target reverses both verdicts."></a>
+
+[Open the demo .blend](https://raw.githubusercontent.com/Humza1423/Humza1423/main/assets/blender2-lab.blend) · In Blender 4.5 LTS, change **Target** from **2000** to **500** in Modifiers to reverse the verdicts.
 
 ---
 
