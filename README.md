@@ -47,11 +47,13 @@ I love learning and then realizing I have so much more to learn. &nbsp; [LinkedI
 
 ---
 
-**[Blender² ↗](https://github.com/rayanali2/blendersquared/tree/codex/agent-native-showcase)** &nbsp; Turn a modeling requirement into a test you can run every time a mesh changes. A local AI agent helps write the check. Preview a repair in Blender, then compare the original and repaired geometry on a computer built from Geometry Nodes.
+**[Blender² ↗](https://github.com/rayanali2/blendersquared/tree/codex/agent-native-showcase)** &nbsp; A computer built inside Blender runs a tiny AI agent entirely in Geometry Nodes. Ask it to fit a tray around two meshes. Move one mesh and the tray widens. Ask for a shelf and the agent changes its tool sequence. The result is a mesh you can keep editing.
 
-<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-lab.mp4"><img src="assets/blender2-lab.webp" width="100%" alt="The Blender² computer checks a two-metre height requirement. The original mesh fails at half a metre and the repair passes. Changing the target reverses both verdicts."></a>
+<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-agent-flow.mp4"><img src="assets/blender2-agent-flow.webp" width="100%" alt="The Geometry Nodes transformer fits a tray, adapts to moved geometry and builds a shelf. The engineering extension then turns a height requirement into a check, previews a repair and verifies the result."></a>
 
-[Open the demo .blend](https://raw.githubusercontent.com/Humza1423/Humza1423/main/assets/blender2-lab.blend) · In Blender 4.5 LTS, change **Target** from **2000** to **500** in Modifiers to reverse the verdicts.
+[Open Agent Studio](https://raw.githubusercontent.com/Humza1423/Humza1423/main/assets/blender2-agent-studio.blend) · In Blender 4.5 LTS, select **Agent Studio** and type **Make a channel** in the modifier’s **Request** field. The native model chooses tools offline from a limited set of supported requests.
+
+The engineering extension also uses local Qwen to turn a written requirement into a reusable mesh check. The second half of the demo follows a height check through preview, apply and verification. [Open the verification scene](https://raw.githubusercontent.com/Humza1423/Humza1423/main/assets/blender2-lab.blend)
 
 ---
 
