@@ -47,9 +47,9 @@ I love learning and then realizing I have so much more to learn. &nbsp; [LinkedI
 
 ---
 
-**[Blender² ↗](https://github.com/rayanali2/blendersquared)** &nbsp; A 3D modeler inside Blender. Here the geometry agent separates two tube profiles that were accidentally welded together.
+**[Blender² ↗](https://github.com/rayanali2/blendersquared)** &nbsp; A 3D modeler inside Blender, with a local AI geometry agent. Geometry Nodes draw the inner viewport, pick the face you click, and extrude it.
 
-<img src="assets/blender2-repair.webp" width="100%" alt="Blender² geometry repair demo. Inspect, split, snap, and weld take the mesh from one connected island to two and reduce its offset from 90 mm to zero.">
+<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-modeler.mp4"><img src="assets/blender2-modeler.webp" width="100%" alt="A desktop monitor shows Blender². The camera moves in as a cube face is selected and extruded, then pulls back to reveal the monitor inside Blender’s own viewport."></a>
 
 ---
 
