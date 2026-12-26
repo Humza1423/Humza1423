@@ -47,11 +47,9 @@ I love learning and then realizing I have so much more to learn. &nbsp; [LinkedI
 
 ---
 
-**[Blender² ↗](https://github.com/rayanali2/blendersquared)** &nbsp; A 3D modeler built inside Blender with Geometry Nodes. Its local geometry agent can check a mesh against a requirement, preview a repair, and run the same check again.
+**[Blender² ↗](https://github.com/rayanali2/blendersquared)** &nbsp; A 3D modeler inside Blender. Here the geometry agent separates two tube profiles that were accidentally welded together.
 
-<a href="https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-demo.mp4"><img src="assets/blender2.gif" width="100%" alt="Blender² running a height check inside Blender. Select the preview to watch the full walkthrough."></a>
-
-[Watch the full demo · 2:15](https://github.com/Humza1423/Humza1423/blob/main/assets/blender2-demo.mp4) · [Try Rayan’s interactive demo](https://rayanali.ca/#blendersquared)
+<img src="assets/blender2-repair.webp" width="100%" alt="Blender² geometry repair demo. Inspect, split, snap, and weld take the mesh from one connected island to two and reduce its offset from 90 mm to zero.">
 
 ---
 
