@@ -21,6 +21,20 @@ I love learning and then realizing I have so much more to learn. &nbsp; [LinkedI
 </p>
 
 <p>
+  <strong>Local AI</strong>&nbsp;
+  <img align="middle" src="assets/skills/transformer-inference.png" alt="Transformer inference" height="28">
+  <img align="middle" src="assets/skills/llama-cpp.png" alt="llama.cpp" height="28">
+  <img align="middle" src="assets/skills/tool-calling.png" alt="Tool calling" height="28">
+</p>
+
+<p>
+  <strong>3D &amp; systems</strong>&nbsp;
+  <img align="middle" src="assets/skills/geometry-nodes.png" alt="Blender Geometry Nodes" height="28">
+  <img align="middle" src="assets/skills/bpy.png" alt="Blender Python (bpy)" height="28">
+  <img align="middle" src="assets/skills/vm-design.png" alt="Virtual machine design" height="28">
+</p>
+
+<p>
   <strong>Full stack</strong>&nbsp;
   <img align="middle" src="assets/skills/react.png" alt="React" height="28">
   <img align="middle" src="assets/skills/nextjs.png" alt="Next.js" height="28">
